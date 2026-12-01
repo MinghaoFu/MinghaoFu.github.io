@@ -316,6 +316,13 @@ export const service = [
   { label: "Journal Reviewer",    value: "IEEE Transactions on Image Processing (TIP) 2024." },
 ];
 
+// Misc reads like a public post: few items, concrete proof points, no
+// laundry list of hobbies. html renders as-is (service values are escaped).
+export const misc = [
+  { label: "Sports", html: 'Tennis since age 10 — <strong>U14 doubles champion</strong>, singles runner-up. Table tennis with the <strong>UCSD team</strong>, and happy to play anything with a ball or a racket. Sports make me feel alive.' },
+  { label: "Hearthstone", html: 'Long-time <strong>top-50 ladder</strong> player. A pro-player path, interrupted by research.' },
+];
+
 // ---- helpers ----
 export function papersByAlbum(albumId){
   return papers.filter(p => p.albumId === albumId);

@@ -1,7 +1,7 @@
 import {
-  me, papers, albums, news, education, service, blogs, authorLinks,
+  me, papers, albums, news, education, service, misc, blogs, authorLinks,
   papersByAlbum, albumById, paperById, popularPapers,
-} from "./data.js?v=20261107a";
+} from "./data.js?v=20261130a";
 
 // Auto-link author names that have a homepage in authorLinks. Splits on commas;
 // keeps the <em> and any */† markers outside the link.
@@ -369,6 +369,13 @@ function renderHome(view){
         <div class="section-head"><h2 class="section-title">Service</h2></div>
         <div class="service-card">
           ${service.map(s => `<p><span class="label">${escapeHtml(s.label)}:</span>${escapeHtml(s.value)}</p>`).join("")}
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2 class="section-title">Misc</h2></div>
+        <div class="service-card">
+          ${misc.map(m => `<p><span class="label">${escapeHtml(m.label)}:</span>${m.html}</p>`).join("")}
         </div>
       </section>
     </div>
