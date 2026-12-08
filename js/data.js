@@ -13,7 +13,7 @@ export const me = {
   // Shown obfuscated ([at]/[dot]) in the About card to deter scrapers.
   contact: "isminghaofu [at] gmail [dot] com",
   bio: [
-    'Ph.D. student at the Halıcıoğlu Data Science Institute, <a href="https://www.ucsd.edu/">UC San Diego</a>.',
+    'Ph.D. student at the Halıcıoğlu Data Science Institute, <a href="https://www.ucsd.edu/">UC San Diego</a>, where I am fortunate to be advised by <a href="https://biweihuang.com/">Biwei Huang</a>.',
     'Earlier, I earned my M.S. in the Machine Learning Department at <a href="https://mbzuai.ac.ae/">MBZUAI</a>, advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Kun Zhang</a>, and was a visiting student at the CLeaR Lab at <a href="https://www.cmu.edu/">CMU</a>, where I worked with <a href="https://www.cmu.edu/dietrich/philosophy/people/faculty/spirtes.html">Peter Spirtes</a>, <a href="https://www.cmu.edu/dietrich/philosophy/people/emeritus/glymour.html">Clark Glymour</a>, and <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Kun Zhang</a>. I received my B.S. in Software Engineering from <a href="https://en.uestc.edu.cn/">UESTC</a> and interned with the Ark NLP Group at Shanghai AI Lab.',
     'My research pursues (1) the theoretical foundations of representation learning, which highlight the importance of (2) collecting diverse data in a principled way — <em>no data diversity, no model intelligence</em>; and (3) how to marry the data diversity to model intelligence, scaling physical world models from first principles.'
   ],
